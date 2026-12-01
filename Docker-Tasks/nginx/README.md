@@ -8,7 +8,7 @@
 
 ![run](./run.png)
 
-`docker imaes`:
+`docker images`:
 
 ![images](./images.png)
 
