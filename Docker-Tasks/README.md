@@ -1,13 +1,7 @@
-## Welcome-to-Docker
+# Навигация
 
-![first-container](./img/first_container.png)
+- [Welcome-to-Docker](./Welcome-to-Docker)
 
-![welcome_fastfetch](./img/welcome_fastfetch.png)
+- [nginx](./nginx)
 
-## nginx
-
-![nginx](./img/nginx.png)
-
-## adminer
-
-![adminer](./img/adminer.png)
+- [adminer](./adminer)
