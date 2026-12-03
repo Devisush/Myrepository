@@ -9,3 +9,5 @@
 - [apache](./apache)
 
 - [Doom](./Doom)
+
+- [Squid Proxy](./Squid-proxy)
