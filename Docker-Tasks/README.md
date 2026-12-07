@@ -17,3 +17,6 @@
 - [Alt Linux](./AltLinux)
 
 - [PostgreSQL](./PostgreSQL)
+
+- [Redis](./Redis)
+
