@@ -21,3 +21,5 @@
 - [Redis](./Redis)
 
 - [Ubuntu](./Ubuntu)
+
+- [Python](./Python)
