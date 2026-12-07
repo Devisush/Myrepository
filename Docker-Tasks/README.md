@@ -13,3 +13,5 @@
 - [Squid Proxy](./Squid-proxy)
 
 - [apache site](./Apache-site)
+
+- [Alt Linux](./AltLinux)
