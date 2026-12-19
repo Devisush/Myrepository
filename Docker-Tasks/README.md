@@ -1,39 +1,43 @@
 # Навигация
 
-- [Welcome-to-Docker](./Welcome-to-Docker)
+1. [Welcome-to-Docker](./Welcome-to-Docker)
 
-- [nginx](./nginx)
+1. [nginx](./nginx)
 
-- [adminer](./adminer)
+1. [adminer](./adminer)
 
-- [apache](./apache)
+1. [apache](./apache)
 
-- [Doom](./Doom)
+1. [Doom](./Doom)
 
-- [Squid Proxy](./Squid-proxy)
+1. [Squid Proxy](./Squid-proxy)
 
-- [apache site](./Apache-site)
+1. [apache site](./Apache-site)
 
-- [Alt Linux](./AltLinux)
+1. [Alt Linux](./AltLinux)
 
-- [PostgreSQL](./PostgreSQL)
+1. [PostgreSQL](./PostgreSQL)
 
-- [Redis](./Redis)
+1. [Redis](./Redis)
 
-- [Ubuntu](./Ubuntu)
+1. [Ubuntu](./Ubuntu)
 
-- [Python](./Python)
+1. [Python](./Python)
 
-- [NodeJS](./NodeJS)
+1. [NodeJS](./NodeJS)
 
-- [MySQL](./MySQL)
+1. [MySQL](./MySQL)
 
-- [MongoDB](./MongoDB)
+1. [MongoDB](./MongoDB)
 
-- [http server](./http-server)
+1. [http server](./http-server)
 
-- [Portainer](./portainer)
+1. [Portainer](./portainer)
 
-- [cAdvisor](./cAdvisor)
+1. [cAdvisor](./cAdvisor)
 
-- [Metasploitable2](./Metasploitable2)
+1. [Metasploitable2](./Metasploitable2)
+
+1. [Speedtest](./Speedtest)
+
+1. [Apache server](./apache-server)
