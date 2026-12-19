@@ -43,3 +43,5 @@
 1. [Apache server](./apache-server)
 
 1. [Jira](./Jira)
+
+1. [Ollama и Open WebUI](./Ollama-and-Open-WebUI)
