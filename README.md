@@ -22,4 +22,4 @@
 ### Лабораторные работы
 
 - [Docker images](./Docker-image-Tasks/)
-- [Docker свои задания](./Docker-own-tasks/)
+- [Docker свои контейнеры](./Docker-own-tasks/)
