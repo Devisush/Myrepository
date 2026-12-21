@@ -13,3 +13,5 @@
 1. [Консольное приложение C++](./cpp-app)
 
 1. [Консольное приложение C++ и FTXUI](./cpp-and-FTXUI)
+
+1. [FTXUI-Wow](./FTXUI-Wow)
