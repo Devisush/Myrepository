@@ -15,3 +15,5 @@
 1. [Консольное приложение C++ и FTXUI](./cpp-and-FTXUI)
 
 1. [FTXUI-Wow](./FTXUI-Wow)
+
+1. [Оконное приложение C++ и FTXUI](./windowed-app-cpp-FTXUI)
