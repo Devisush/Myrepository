@@ -7,3 +7,5 @@
 1. [Простое приложение Python](./simple-python-app)
 
 1. [Простое приложение Flask](./simple-flask-app)
+
+1. [Приложение на C# (.NET)](./cs-app)
