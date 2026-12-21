@@ -17,3 +17,5 @@
 1. [FTXUI-Wow](./FTXUI-Wow)
 
 1. [Оконное приложение C++ и FTXUI](./windowed-app-cpp-FTXUI)
+
+1. [Приложение на Rust](./rust-app)
